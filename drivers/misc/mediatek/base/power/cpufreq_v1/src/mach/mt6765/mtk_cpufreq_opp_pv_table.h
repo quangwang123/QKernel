@@ -226,7 +226,7 @@ static unsigned int c65Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 
 static unsigned int c62Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 	/* Freq, Vproc, post_div, clk_div */
-	{ 2001, 96, 1, 1 },	/* L */
+	{ 2201, 96, 1, 1 },	/* L */
 	{ 1961, 88, 1, 1 },
 	{ 1927, 81, 1, 1 },
 	{ 1897, 75, 1, 1 },
@@ -243,7 +243,7 @@ static unsigned int c62Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 	{  979, 16, 2, 1 },
 	{  400, 13, 2, 1 },
 
-	{ 1500, 96, 2, 1 },	/* LL */
+	{ 1700, 96, 2, 1 },	/* LL */
 	{ 1429, 88, 2, 1 },
 	{ 1367, 81, 2, 1 },
 	{ 1314, 75, 2, 1 },
@@ -260,7 +260,7 @@ static unsigned int c62Tbl[NR_FREQ * NR_MT_CPU_DVFS][ARRAY_COL_SIZE] = {
 	{  501, 18, 4, 1 },
 	{  300, 13, 4, 2 },
 
-	{ 1201, 96, 2, 1 },	/* CCI */
+	{ 1221, 96, 2, 1 },	/* CCI */
 	{  997, 88, 2, 1 },
 	{  953, 81, 2, 1 },
 	{  915, 75, 2, 1 },
