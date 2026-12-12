@@ -472,7 +472,7 @@
 #define CPU_DVFS_FREQ15_LL_C62    300000    /* KHz */
 
 /* for DVFS OPP table CCI */
-#define CPU_DVFS_FREQ0_CCI_C62    1221000    /* KHz */
+#define CPU_DVFS_FREQ0_CCI_C62    1201000    /* KHz */
 #define CPU_DVFS_FREQ1_CCI_C62     997000    /* KHz */
 #define CPU_DVFS_FREQ2_CCI_C62     953000    /* KHz */
 #define CPU_DVFS_FREQ3_CCI_C62     915000    /* KHz */
