@@ -524,7 +524,7 @@
 #define CPU_DVFS_VOLT14_VPROC_LL_C62    63125          /* 10uV */
 #define CPU_DVFS_VOLT15_VPROC_LL_C62    60000          /* 10uV */
 
-#define CPU_DVFS_VOLT0_VPROC_CCI_C62    126875          /* 10uV */
+#define CPU_DVFS_VOLT0_VPROC_CCI_C62    111875          /* 10uV */
 #define CPU_DVFS_VOLT1_VPROC_CCI_C62    102500          /* 10uV */
 #define CPU_DVFS_VOLT2_VPROC_CCI_C62    102500          /* 10uV */
 #define CPU_DVFS_VOLT3_VPROC_CCI_C62     98750          /* 10uV */
