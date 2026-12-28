@@ -70,7 +70,7 @@
 #define DEF_CPU_RUSH_BOOST_THRESHOLD	(98)
 #define DEF_CPU_RUSH_BOOST_TIMES	(1)
 
-#define EN_HPS_LOG			(1)
+#define EN_HPS_LOG			(0)
 #define EN_ISR_LOG			(0)
 
 #define HPS_HRT_BT_EN			(1)
