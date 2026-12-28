@@ -802,7 +802,8 @@ PVRSRV_ERROR OSInstallMISR(IMG_HANDLE *hMISRData, PFN_MISR pfnMISR,
 
 	PVR_DPF((PVR_DBG_MESSAGE, "Installing MISR with cookie %p", psMISRData));
 
-	psMISRData->psWorkQueue = create_singlethread_workqueue("pvr_misr");
+	psMISRData->psWorkQueue = alloc_ordered_workqueue("pvr_misr",
+						  WQ_HIGHPRI | WQ_MEM_RECLAIM);
 
 	if (psMISRData->psWorkQueue == NULL)
 	{
